@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="extName">MD Viewer</title>
+  <link rel="stylesheet" href="../styles/ui.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="brand">
+    <img src="../icons/icon-32.png" alt="">
+    <h1 data-i18n="extName">MD Viewer</h1>
+  </header>
+
+  <div id="file-access" class="status" data-state="unknown">
+    <div>
+      <p class="title" id="file-access-title"></p>
+      <p class="hint" id="file-access-hint"></p>
+      <button type="button" class="btn primary" id="open-details" data-i18n="optOpenDetails" hidden>Open</button>
+    </div>
+  </div>
+
+  <section>
+    <div class="row">
+      <span class="label" data-i18n="theme">Theme</span>
+      <div class="segmented" role="group">
+        <button type="button" data-theme-choice="system" data-i18n="theme_system">System</button>
+        <button type="button" data-theme-choice="light" data-i18n="theme_light">Light</button>
+        <button type="button" data-theme-choice="dark" data-i18n="theme_dark">Dark</button>
+      </div>
+    </div>
+    <div class="row">
+      <label for="readingMode" data-i18n="readingMode">Reading mode</label>
+      <input type="checkbox" class="switch" id="readingMode" data-setting="readingMode">
+    </div>
+    <div class="row">
+      <label for="tocVisible" data-i18n="optTocVisible">Show the outline</label>
+      <input type="checkbox" class="switch" id="tocVisible" data-setting="tocVisible">
+    </div>
+    <div class="row">
+      <label for="liveReload" data-i18n="optLiveReload">Live reload</label>
+      <input type="checkbox" class="switch" id="liveReload" data-setting="liveReload">
+    </div>
+  </section>
+
+  <footer>
+    <button type="button" class="btn" id="all-settings" data-i18n="optAllSettings">All settings</button>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

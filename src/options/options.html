@@ -1,0 +1,128 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="optTitle">Settings</title>
+  <link rel="stylesheet" href="../styles/ui.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <header class="brand">
+      <img src="../icons/icon-48.png" alt="">
+      <h1 data-i18n="extName">MD Viewer</h1>
+      <span class="version" id="version"></span>
+    </header>
+
+    <section id="welcome" class="card welcome" hidden>
+      <h2 data-i18n="welcomeTitle">Welcome</h2>
+      <p data-i18n="welcomeIntro"></p>
+      <ol>
+        <li data-i18n="welcomeStep1"></li>
+        <li data-i18n="welcomeStep2"></li>
+        <li data-i18n="welcomeStep3"></li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="optFileAccess">Local files</h2>
+      <div id="file-access" class="status" data-state="unknown">
+        <div>
+          <p class="title" id="file-access-title"></p>
+          <p class="hint" id="file-access-hint"></p>
+        </div>
+        <button type="button" class="btn" id="open-details" data-i18n="optOpenDetails" hidden>Open</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="optAppearance">Appearance</h2>
+      <div class="row">
+        <label for="theme" data-i18n="theme">Theme</label>
+        <select id="theme" data-setting="theme">
+          <option value="system" data-i18n="theme_system">System</option>
+          <option value="light" data-i18n="theme_light">Light</option>
+          <option value="dark" data-i18n="theme_dark">Dark</option>
+        </select>
+      </div>
+      <div class="row">
+        <label for="fontFamily" data-i18n="optFontFamily">Font</label>
+        <select id="fontFamily" data-setting="fontFamily">
+          <option value="sans" data-i18n="optFontSans">Sans-serif</option>
+          <option value="serif" data-i18n="optFontSerif">Serif</option>
+        </select>
+      </div>
+      <div class="row">
+        <label for="fontSize" data-i18n="optFontSize">Font size</label>
+        <input type="range" id="fontSize" data-setting="fontSize" min="12" max="28" step="1">
+        <output for="fontSize" data-unit="px"></output>
+      </div>
+      <div class="row">
+        <label for="lineHeight" data-i18n="optLineHeight">Line height</label>
+        <input type="range" id="lineHeight" data-setting="lineHeight" min="1.2" max="2.2" step="0.05">
+        <output for="lineHeight" data-unit=""></output>
+      </div>
+      <div class="row">
+        <label for="contentWidth" data-i18n="optContentWidth">Page width</label>
+        <input type="range" id="contentWidth" data-setting="contentWidth" min="600" max="1600" step="20">
+        <output for="contentWidth" data-unit="px"></output>
+      </div>
+      <div class="row">
+        <label for="tocVisible"><span data-i18n="optTocVisible">Show the outline</span></label>
+        <input type="checkbox" class="switch" id="tocVisible" data-setting="tocVisible">
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="readingMode">Reading mode</h2>
+      <div class="row">
+        <label for="readingMode"><span data-i18n="optReadingDefault">Open documents in reading mode</span></label>
+        <input type="checkbox" class="switch" id="readingMode" data-setting="readingMode">
+      </div>
+      <div class="row">
+        <label for="readingWidth" data-i18n="optReadingWidth">Column width</label>
+        <input type="range" id="readingWidth" data-setting="readingWidth" min="480" max="1000" step="20">
+        <output for="readingWidth" data-unit="px"></output>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="optBehaviour">Behaviour</h2>
+      <div class="row">
+        <label for="liveReload"><span data-i18n="optLiveReload">Live reload</span><span class="hint" data-i18n="optLiveReloadHint"></span></label>
+        <input type="checkbox" class="switch" id="liveReload" data-setting="liveReload">
+      </div>
+      <div class="row">
+        <label for="frontMatter" data-i18n="optFrontMatter">Front matter</label>
+        <select id="frontMatter" data-setting="frontMatter">
+          <option value="hide" data-i18n="optFrontMatterHide">Hide</option>
+          <option value="table" data-i18n="optFrontMatterTable">Show as table</option>
+        </select>
+      </div>
+      <div class="row">
+        <label for="blockExternalImages"><span data-i18n="optBlockImages">Block images from the web</span><span class="hint" data-i18n="optBlockImagesHint"></span></label>
+        <input type="checkbox" class="switch" id="blockExternalImages" data-setting="blockExternalImages">
+      </div>
+      <div class="row">
+        <label for="enableRemote"><span data-i18n="optRemote">Show .md files on the web too</span><span class="hint" data-i18n="optRemoteHint"></span></label>
+        <input type="checkbox" class="switch" id="enableRemote">
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="shortcuts">Keyboard shortcuts</h2>
+      <dl class="shortcuts">
+        <dt><kbd>t</kbd></dt><dd data-i18n="shortcutTheme"></dd>
+        <dt><kbd>r</kbd></dt><dd data-i18n="shortcutReading"></dd>
+        <dt><kbd>o</kbd></dt><dd data-i18n="shortcutToc"></dd>
+        <dt><kbd>u</kbd></dt><dd data-i18n="shortcutRaw"></dd>
+        <dt><kbd>?</kbd></dt><dd data-i18n="shortcutHelp"></dd>
+      </dl>
+    </section>
+
+    <p class="footer" data-i18n="optPrivacy"></p>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

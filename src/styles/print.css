@@ -1,0 +1,54 @@
+/* Print / PDF: document only, always in the light palette (a dark page would waste ink and lose contrast). */
+#mdv-toolbar,
+#mdv-toc,
+#mdv-backdrop,
+#mdv-help,
+.mdv-copy,
+.mdv-anchor,
+.mdv-blocked-img { display: none !important; }
+
+:root,
+:root[data-theme] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --bg-subtle: #f6f8fa;
+  --bg-muted: #eff2f5;
+  --bg-toolbar: #ffffff;
+  --fg: #1f2328;
+  --fg-muted: #59636e;
+  --border: #d1d9e0;
+  --border-muted: #d1d9e0;
+  --accent: #0969da;
+  --accent-subtle: #ddf4ff;
+  --code-bg: #f6f8fa;
+  --inline-code-bg: #818b981f;
+  --shadow: none;
+  --note: #0969da;
+  --tip: #1a7f37;
+  --important: #8250df;
+  --warning: #9a6700;
+  --caution: #d1242f;
+  --hl-keyword: #cf222e;
+  --hl-entity: #8250df;
+  --hl-constant: #0550ae;
+  --hl-string: #0a3069;
+  --hl-variable: #953800;
+  --hl-comment: #59636e;
+  --hl-tag: #116329;
+  --hl-deleted-bg: #ffebe9;
+  --hl-deleted: #82071e;
+  --hl-added-bg: #dafbe1;
+  --hl-added: #116329;
+}
+
+/* Diagrams drawn with the dark Mermaid theme: invert to dark-on-white, keeping hues. */
+.mermaid-diagram[data-mermaid-theme="dark"] { filter: invert(1) hue-rotate(180deg); }
+
+#mdv-content { margin: 0 !important; padding: 0 !important; }
+.markdown-body { display: block !important; max-width: none !important; }
+#mdv-raw { display: none !important; }
+.mdv-chunk { content-visibility: visible !important; }
+.markdown-body pre,
+.markdown-body pre code { white-space: pre-wrap; }
+.markdown-body :is(h1, h2, h3, h4) { break-after: avoid; }
+.markdown-body :is(pre, table, img, .mermaid-diagram, .markdown-alert) { break-inside: avoid; }

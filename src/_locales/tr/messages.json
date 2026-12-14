@@ -1,0 +1,194 @@
+{
+  "extName": {
+    "message": "MD Viewer"
+  },
+  "extDescription": {
+    "message": "Yerel ve web'deki Markdown dosyalarını içerik haritası, açık/koyu tema ve okuma moduyla gösterir."
+  },
+  "tocTitle": {
+    "message": "İçindekiler"
+  },
+  "toggleToc": {
+    "message": "İçerik haritasını göster/gizle"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "theme_system": {
+    "message": "Sistem"
+  },
+  "theme_light": {
+    "message": "Açık"
+  },
+  "theme_dark": {
+    "message": "Koyu"
+  },
+  "readingMode": {
+    "message": "Okuma modu"
+  },
+  "rawView": {
+    "message": "Ham metin"
+  },
+  "print": {
+    "message": "Yazdır / PDF"
+  },
+  "settings": {
+    "message": "Ayarlar"
+  },
+  "shortcuts": {
+    "message": "Klavye kısayolları"
+  },
+  "shortcutTheme": {
+    "message": "Temayı değiştir (Sistem → Açık → Koyu)"
+  },
+  "shortcutReading": {
+    "message": "Okuma modunu aç/kapat"
+  },
+  "shortcutToc": {
+    "message": "İçerik haritasını göster/gizle"
+  },
+  "shortcutRaw": {
+    "message": "Ham metni aç/kapat"
+  },
+  "shortcutHelp": {
+    "message": "Bu yardımı göster"
+  },
+  "shortcutClose": {
+    "message": "Panelleri kapat"
+  },
+  "copy": {
+    "message": "Kodu kopyala"
+  },
+  "copied": {
+    "message": "Kopyalandı"
+  },
+  "reload": {
+    "message": "Dosyayı yenile (Shift+R)"
+  },
+  "loadImage": {
+    "message": "Resmi yükle"
+  },
+  "mermaidError": {
+    "message": "Diyagram çizilemedi:"
+  },
+  "alertNote": {
+    "message": "Not"
+  },
+  "alertTip": {
+    "message": "İpucu"
+  },
+  "alertImportant": {
+    "message": "Önemli"
+  },
+  "alertWarning": {
+    "message": "Uyarı"
+  },
+  "alertCaution": {
+    "message": "Dikkat"
+  },
+  "optTitle": {
+    "message": "MD Viewer ayarları"
+  },
+  "welcomeTitle": {
+    "message": "Hoş geldiniz! Tek adım kaldı"
+  },
+  "welcomeIntro": {
+    "message": "Tarayıcılar, siz izin verene kadar eklentilerin yerel dosyaları açmasına izin vermez. Bunu bir kez yapın:"
+  },
+  "welcomeStep1": {
+    "message": "Aşağıdaki düğmeyle eklenti ayrıntıları sayfasını açın (ya da araç çubuğundaki simgeye sağ tıklayıp “Uzantıyı yönet”i seçin)."
+  },
+  "welcomeStep2": {
+    "message": "“Dosya URL'lerine erişime izin ver” seçeneğini açın."
+  },
+  "welcomeStep3": {
+    "message": "Herhangi bir .md dosyasını açın (tarayıcıya sürükleyin ya da Ctrl+O). Önceden açık sekmeleri yenileyin."
+  },
+  "optFileAccess": {
+    "message": "Yerel dosyalar"
+  },
+  "optOpenDetails": {
+    "message": "Eklenti ayrıntılarını aç"
+  },
+  "optAppearance": {
+    "message": "Görünüm"
+  },
+  "optFontFamily": {
+    "message": "Yazı tipi"
+  },
+  "optFontSans": {
+    "message": "Sans-serif (düz)"
+  },
+  "optFontSerif": {
+    "message": "Serif (tırnaklı)"
+  },
+  "optFontSize": {
+    "message": "Yazı boyutu"
+  },
+  "optLineHeight": {
+    "message": "Satır aralığı"
+  },
+  "optContentWidth": {
+    "message": "Sayfa genişliği"
+  },
+  "optTocVisible": {
+    "message": "İçerik haritasını göster"
+  },
+  "optReadingDefault": {
+    "message": "Belgeleri okuma modunda aç"
+  },
+  "optReadingWidth": {
+    "message": "Okuma sütunu genişliği"
+  },
+  "optBehaviour": {
+    "message": "Davranış"
+  },
+  "optLiveReload": {
+    "message": "Canlı yenileme"
+  },
+  "optLiveReloadHint": {
+    "message": "Yerel dosya kaydedildiğinde okuduğunuz yeri koruyarak yeniden gösterir."
+  },
+  "optFrontMatter": {
+    "message": "Front matter (YAML)"
+  },
+  "optFrontMatterHide": {
+    "message": "Gizle"
+  },
+  "optFrontMatterTable": {
+    "message": "Tablo olarak göster"
+  },
+  "optBlockImages": {
+    "message": "Web'deki resimleri engelle"
+  },
+  "optBlockImagesHint": {
+    "message": "Başka sunuculara bağlanmak yerine “Resmi yükle” düğmesi gösterir."
+  },
+  "optRemote": {
+    "message": "Web'deki .md dosyalarını da göster"
+  },
+  "optRemoteHint": {
+    "message": "Sitelere erişim izni ister; yalnızca düz metin .md sayfaları değiştirilir."
+  },
+  "optPrivacy": {
+    "message": "MD Viewer tamamen tarayıcınızda çalışır. Hiçbir yere veri göndermez."
+  },
+  "optAllSettings": {
+    "message": "Tüm ayarlar"
+  },
+  "fileAccessOn": {
+    "message": "Yerel .md dosyaları etkin"
+  },
+  "fileAccessOnHint": {
+    "message": "Görüntülemek için bu tarayıcıda herhangi bir .md dosyası açın."
+  },
+  "fileAccessOff": {
+    "message": "Yerel dosyalara henüz izin verilmedi"
+  },
+  "fileAccessHow": {
+    "message": "Eklenti ayrıntılarını açın ve “Dosya URL'lerine erişime izin ver” seçeneğini etkinleştirin."
+  },
+  "fileAccessHowEdge": {
+    "message": "Eklenti ayrıntılarını açın ve “Dosya URL'lerine erişime izin ver” seçeneğini etkinleştirin."
+  }
+}

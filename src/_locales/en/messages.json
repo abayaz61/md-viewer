@@ -1,0 +1,194 @@
+{
+  "extName": {
+    "message": "MD Viewer"
+  },
+  "extDescription": {
+    "message": "Renders local and web Markdown files with an outline, light/dark themes and a reading mode."
+  },
+  "tocTitle": {
+    "message": "Contents"
+  },
+  "toggleToc": {
+    "message": "Show/hide outline"
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "theme_system": {
+    "message": "System"
+  },
+  "theme_light": {
+    "message": "Light"
+  },
+  "theme_dark": {
+    "message": "Dark"
+  },
+  "readingMode": {
+    "message": "Reading mode"
+  },
+  "rawView": {
+    "message": "Raw text"
+  },
+  "print": {
+    "message": "Print / PDF"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "shortcuts": {
+    "message": "Keyboard shortcuts"
+  },
+  "shortcutTheme": {
+    "message": "Switch theme (System → Light → Dark)"
+  },
+  "shortcutReading": {
+    "message": "Reading mode on/off"
+  },
+  "shortcutToc": {
+    "message": "Show/hide outline"
+  },
+  "shortcutRaw": {
+    "message": "Raw text on/off"
+  },
+  "shortcutHelp": {
+    "message": "Show this help"
+  },
+  "shortcutClose": {
+    "message": "Close panels"
+  },
+  "copy": {
+    "message": "Copy code"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "reload": {
+    "message": "Reload file (Shift+R)"
+  },
+  "loadImage": {
+    "message": "Load image"
+  },
+  "mermaidError": {
+    "message": "Diagram could not be drawn:"
+  },
+  "alertNote": {
+    "message": "Note"
+  },
+  "alertTip": {
+    "message": "Tip"
+  },
+  "alertImportant": {
+    "message": "Important"
+  },
+  "alertWarning": {
+    "message": "Warning"
+  },
+  "alertCaution": {
+    "message": "Caution"
+  },
+  "optTitle": {
+    "message": "MD Viewer settings"
+  },
+  "welcomeTitle": {
+    "message": "Welcome! One step left"
+  },
+  "welcomeIntro": {
+    "message": "Browsers do not let extensions open local files until you allow it. Do this once:"
+  },
+  "welcomeStep1": {
+    "message": "Open the extension details page with the button below (or right-click the toolbar icon → Manage extension)."
+  },
+  "welcomeStep2": {
+    "message": "Turn on “Allow access to file URLs”."
+  },
+  "welcomeStep3": {
+    "message": "Open any .md file (drag it into the browser or press Ctrl+O). Reload tabs that were already open."
+  },
+  "optFileAccess": {
+    "message": "Local files"
+  },
+  "optOpenDetails": {
+    "message": "Open extension details"
+  },
+  "optAppearance": {
+    "message": "Appearance"
+  },
+  "optFontFamily": {
+    "message": "Font"
+  },
+  "optFontSans": {
+    "message": "Sans-serif"
+  },
+  "optFontSerif": {
+    "message": "Serif"
+  },
+  "optFontSize": {
+    "message": "Font size"
+  },
+  "optLineHeight": {
+    "message": "Line height"
+  },
+  "optContentWidth": {
+    "message": "Page width"
+  },
+  "optTocVisible": {
+    "message": "Show the outline"
+  },
+  "optReadingDefault": {
+    "message": "Open documents in reading mode"
+  },
+  "optReadingWidth": {
+    "message": "Reading column width"
+  },
+  "optBehaviour": {
+    "message": "Behaviour"
+  },
+  "optLiveReload": {
+    "message": "Live reload"
+  },
+  "optLiveReloadHint": {
+    "message": "Re-render a local file when it is saved, keeping your place."
+  },
+  "optFrontMatter": {
+    "message": "Front matter (YAML)"
+  },
+  "optFrontMatterHide": {
+    "message": "Hide"
+  },
+  "optFrontMatterTable": {
+    "message": "Show as a table"
+  },
+  "optBlockImages": {
+    "message": "Block images from the web"
+  },
+  "optBlockImagesHint": {
+    "message": "Show a “Load image” button instead of contacting other servers."
+  },
+  "optRemote": {
+    "message": "Show .md files on the web too"
+  },
+  "optRemoteHint": {
+    "message": "Asks for access to websites; only plain-text .md pages are changed."
+  },
+  "optPrivacy": {
+    "message": "MD Viewer works entirely in your browser. It sends no data anywhere."
+  },
+  "optAllSettings": {
+    "message": "All settings"
+  },
+  "fileAccessOn": {
+    "message": "Local .md files are enabled"
+  },
+  "fileAccessOnHint": {
+    "message": "Open any .md file in this browser to view it."
+  },
+  "fileAccessOff": {
+    "message": "Local files are not allowed yet"
+  },
+  "fileAccessHow": {
+    "message": "Open the extension details and turn on “Allow access to file URLs”."
+  },
+  "fileAccessHowEdge": {
+    "message": "Open the extension details and turn on “Allow access to file URLs”."
+  }
+}

@@ -1,0 +1,13 @@
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+.brand { margin-bottom: 24px; }
+.brand h1 { font-size: 20px; }
+.version { color: var(--fg-muted); font-size: 12px; }
+.card { margin-bottom: 16px; padding: 16px 20px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg); }
+.card h2 { margin: 0 0 8px; font-size: 15px; }
+.welcome { background: var(--accent-subtle); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+.welcome ol { margin: 8px 0 0; padding-left: 20px; }
+.welcome li + li { margin-top: 4px; }
+.status { justify-content: space-between; align-items: center; }
+.shortcuts { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; margin: 0; }
+.shortcuts dd { margin: 0; color: var(--fg-muted); }
+.footer { color: var(--fg-muted); font-size: 12.5px; text-align: center; }

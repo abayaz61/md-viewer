@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+keys/
+*.pem
+test-results/
+playwright-report/
+.superpowers/
+.e2e-profile/
+.claude/settings.local.json

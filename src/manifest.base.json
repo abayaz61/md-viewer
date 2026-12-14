@@ -1,0 +1,66 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "short_name": "MD Viewer",
+  "description": "__MSG_extDescription__",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "__MSG_extName__",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png"
+    }
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "background": {
+    "service_worker": "background/sw.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "file:///*"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "styles/*",
+        "vendor/*",
+        "lazy/*"
+      ],
+      "matches": [
+        "file:///*",
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApKMYIwMktZ1uD1kPwrC8RXMczQ8d1cFPQ12xSU1fARkZdo1+55kbv6UPyWWXKKYlvULFlsnsfoWTdXue0kDdN3VXN3hj3jjwMUHdqNMtNs6dyUZEv7FHHGLDvls55gmZVMxUd60+opFp2ltwhHOmRoM9BP5zZFqK6PB72S9wTyeY09tqXVPriOFlvNFTrJCR2RhIhkAbORHIt+zkCvymtojFcYbucBn11rrrtGdVEUVYhvltIwPj0yfBR9eKe4A4iqqt+0vkn5UNzBNcNLUZPs9SRC0MvCBCn/lbXOOL+MYocaJt7I9bUP0KzkNnMCyFM3Y+unQC5T7t09rimOQF1wIDAQAB"
+}
